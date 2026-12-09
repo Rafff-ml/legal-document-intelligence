@@ -1,0 +1,197 @@
+--- Page 1 ---
+           DON BOSCO INSTITUTE OF TECHNOLOGY 
+  An Autonomous Institute under VTU 
+Kumbalagodu, Mysuru Road, Bengaluru – 560074  
+Question Bank 
+ 
+    Course Name: Theory of Computation  
+   Course Code: B24AD52 
+   Semester:V                                Date of Given:  7/11/2026                       Date of Submission:  16/11/2026 
+ 
+Sl. No. 
+MODULE- 2 
+CO 
+RBTL 
+1. 
+i) Define Regular Expression with an example. 
+ii) Explain the Applications of Regular Expressions. 
+iii) Sketch the regular expression of following and also define Regular 
+expression 
+a) L = {w | {a,b}* : |w| is even} 
+b) L = {w 𝜖 {a,b}* : w contains an odd number of a’s}. 
+c) L = {w  𝜖 {a,b}* : there is no more than one b} 
+d) String of a’s and b’s whose length is either even or multiple of 3. 
+e) L = {w 𝜖 {0,1}* : w does not have 001 as a substring} 
+f) The set of strings containing even no of a’s followed by odd no of b’s 
+iv) Obtain the Regular Expression for the following finite state machine 
+ 
+CO2 
+L3 
+2. 
+Convert the following automaton to a regular expression using “State Elimination 
+Technique” 
+ 
+CO2 
+L3 
+3. 
+i) Prove that the RL are closed under Union, Concatenation and Star 
+ii) Show that L is RL, then complement of L denoted by L is also regular 
+iii) If L and M are RL, prove that L ∩ M is Regular 
+CO2 
+L3 
+4. 
+i) State and prove Pumping Lemma for Regular language. Explain the 
+Applications of Pumping lemma 
+ii) Apply Pumping Lemma for the following languages and prove that they are not 
+Regular 
+a) L = {wwR | W 𝜖 (0 + 1) * } 
+b) L = {an bn | n ≥ 0} 
+c) L = {an bn | n ≥ 1} 
+d) L = {0m 1n | m ≥  n, ∑ = {0,1} } 
+e) L = {ai bj : i, j ≥0 and i ≠ j} 
+f) L = {ai bj ck : i, j, k ≥0 and (if i=1 then j=k) 
+CO2 
+L3 
+ 
+
+
+--- Page 2 ---
+5. 
+Minimize the following DFA  
+δ 
+0 
+1 
+ A 
+B 
+E 
+B 
+C 
+F 
+  *C 
+D 
+H 
+D 
+E 
+H 
+E 
+F 
+I 
+*F 
+G 
+B 
+G 
+H 
+B 
+H 
+I 
+C 
+*I 
+A 
+E 
+CO2 
+L3 
+6. 
+Obtain a Finite Automata for Regular Expression 
+ i) (a+b)*aa(a+b)* 
+ ii) a*+b*+c* 
+CO2 
+L3 
+ 
+MODULE- 3 
+ 
+ 
+1. 
+i) Outline Context Free Grammar (CFG) with an example. 
+ii) Outline Left-Most Derivation, Right-Most Derivation and Parse Tree with an 
+example. 
+CO3 
+L2 
+2. 
+Consider the following grammar G: S → 0S1 | SS | l0 
+Show a parse tree produced by G for each of the following strings 
+(i) 010110 
+(ii) 00101101 
+CO3 
+L2 
+3. 
+Obtain the grammar to generate the following language: 
+a) L = {w : w is a palindrome, where W ∈ (a, b) *} 
+b) L = {w : Na (w) mod 2 = 0, where W ∈ (a, b) *} 
+c) L = {an b2n | n ≥ 1} 
+d) L = {w | na(w) = nb(w)} 
+e) L = {an bm ck | n+2m=k for n≥0, m≥0} 
+f) L = {0 i1j | i≠j, i≥0 and j≥0} 
+g) L = {a2nb2m |m≥0, n≥0} 
+h) L = {Strings of a’s and b’s with equal number of a’s and b’s } 
+CO3 
+L3 
+4. 
+Define Ambiguous Grammar. Show that the following grammar is ambiguous. 
+a) S  a | Sa | bSS | SSb | SbS 
+ 
+ 
+ 
+b) S   SbS | a 
+ 
+ 
+         OR 
+ 
+ 
+ 
+ 
+ 
+Prove that the grammar is ambiguous for W = ababa 
+ 
+                         OR 
+Show that the grammar is ambiguous for W = abababa by 
+ 
+(i) Parse tree 
+(ii) L M D 
+(iii)R M D 
+c) S   SS | (S) | 𝜀     over W = (( )( )( ))  
+ 
+ 
+d) S   AB | aaB 
+ 
+ 
+ 
+ 
+ 
+A   Aa | a 
+B   b 
+e) E   E+E | E–E | E*E | E/E | (E) | a 
+CO3 
+L3 
+5. 
+Show that the grammar below is ambiguous. 
+(i) E E + E | E * E | (E) | id 
+(ii) E   EAE | (E) | id  
+           A   + | - | * | ↑ for the String W= id + id * id 
+(iii) S   aSbS | bSaS | ε     for the string W = abab 
+CO3 
+L3 
+
+
+--- Page 3 ---
+6. 
+i) Outline PDA and Describe the Language accepted by PDA and explain the 
+conditions for the Deterministic PDA 
+ii) Describe instantaneous description of PDA? What are the two ways of 
+accepting languages in PDA 
+CO3 
+L2 
+7 
+Build PDA for the following languages and check whether deterministic or non-
+deterministic PDA, show the sequence of moves made by the PDA for the given 
+input string. 
+(i) L = {anbn : w 𝜖 {a,b}*, n ≥ 1} and the input String : aaabbb, aabbb 
+(ii) L = {anb2n : n ≥ 1} and the input String : aaabbbbbb 
+(iii) L = {wcwR : w 𝜖 {a,b}*} and the input String : aabcbaa, aacbab 
+(iv) L = {w 𝜖 {a,b}* : na (w) ≥nb (w)} 
+CO3 
+L3 
+ 
+ 
+ 
+
+
