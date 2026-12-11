@@ -1,25 +1,3 @@
-# Legal Document Intelligence
-
-A Python-based application for extracting text and key information from legal PDF documents using PDF parsing and OCR.
-
-## Features
-
-- Extract text from digital PDFs using PyMuPDF.
-- Extract text from scanned PDFs using Tesseract OCR.
-- Identify names and organizations using spaCy.
-- Extract dates, case numbers and legal sections using regular expressions.
-- Identify parties such as petitioners, respondents, plaintiffs and defendants.
-- Save extracted information in structured JSON format.
-
-## Tech Stack
-
-- Python
-- PyMuPDF
-- Tesseract OCR
-- Pytesseract
-- Pillow
-- spaCy
-
 ## Project Structure
 
 ```text
